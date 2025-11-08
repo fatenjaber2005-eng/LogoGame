@@ -1,0 +1,93 @@
+/* start our css page */
+
+/* global attributes */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* body style */
+body {
+    background-color: rgb(238, 240, 238);
+    text-align: center;
+    font-family: cursive, Arial, Helvetica, sans-serif;
+}
+
+/* about header page */
+main header {
+    width: 80%;
+    margin: 50px auto;
+    border-radius: 15px;
+    border: solid rgb(251, 247, 247);
+    background-color: rgb(233, 240, 235);
+    padding: 20px;
+}
+
+/* about nav */
+main header nav {
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* style of h6 */
+main header nav h5 {
+    margin-top: 15px;
+    color: #333;
+}
+
+/* our pictures */
+main header .pict {
+    position: relative;
+    display: inline-block;
+    width: 23%;
+    height: 225px;
+    margin: 10px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #4429be;
+    vertical-align: top; /* عشان الصور تصف صح */
+}
+
+/* image style */
+main header .pict img {
+    width: 100%;
+    height: 100%;
+    border-radius: 7px;
+    display: block;
+}
+
+/* paragraph hidden by default */
+main header .pict p {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background-color: #f1eeee;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-y: auto;
+}
+
+main header .pict p span {
+    color: red;
+    font-weight: bold;
+}
+
+/* hover effect */
+main header .pict:hover img {
+    display: none;
+}
+
+main header .pict:hover p {
+    display: block;
+}
+
+
+
+
+
